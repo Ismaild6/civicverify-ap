@@ -124,6 +124,5 @@ I used an AI coding assistant to scaffold the React/Tailwind UI components, writ
 
 ---
 
-## Demo: <Add live URL and 3–5 minute video link here>
-- **Live App:** `<deploy URL — see DEPLOYMENT.md for 1-minute Vercel/Netlify setup>`
-- **Video Walkthrough (3–5 min):** `<Loom / YouTube unlisted link>`
+## Demo: https://playful-chebakia-a1b404.netlify.app
+- **Live App: https://playful-chebakia-a1b404.netlify.app (click Load 7 Samples or upload any PDF/scan to test)
